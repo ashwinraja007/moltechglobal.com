@@ -44,7 +44,7 @@ const ContactCard = ({
 
 /* FULL FORM COMPONENT (FormSubmit integrated) */
 const GetInTouchCard: React.FC = () => {
-  const recipientEmail = "info@moltechglobal.com";
+  const recipientEmail = "karthikjungleemara@gmail.com";
 
   return (
     <form
