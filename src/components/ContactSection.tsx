@@ -1,7 +1,6 @@
 // src/components/ContactSection.tsx
 import React from "react";
 import { Mail } from "lucide-react";
-import GetInTouchCard from "@/components/GetInTouchCard";
 
 /* Small card used for Email */
 const ContactCard = ({
@@ -43,6 +42,72 @@ const ContactCard = ({
   );
 };
 
+/* FULL FORM COMPONENT (FormSubmit integrated) */
+const GetInTouchCard: React.FC = () => {
+  const recipientEmail = "info@moltechglobal.com";
+
+  return (
+    <form
+      action={`https://formsubmit.co/${encodeURIComponent(recipientEmail)}`}
+      method="POST"
+      className="grid gap-4"
+    >
+      {/* Hidden FormSubmit settings */}
+      <input type="hidden" name="_subject" value="New Contact Request From Website" />
+      <input type="hidden" name="_next" value="https://moltechglobal.com/thank-you" />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="text" name="_honey" style={{ display: "none" }} tabIndex={-1} />
+
+      <div>
+        <label className="block text-sm font-medium text-gray-700">Full name</label>
+        <input
+          name="name"
+          type="text"
+          required
+          className="mt-1 block w-full rounded-lg border-gray-200 shadow-sm p-3"
+          placeholder="Your full name"
+        />
+      </div>
+
+      <div>
+        <label className="block text-sm font-medium text-gray-700">Email</label>
+        <input
+          name="email"
+          type="email"
+          required
+          className="mt-1 block w-full rounded-lg border-gray-200 shadow-sm p-3"
+          placeholder="you@example.com"
+        />
+      </div>
+
+      <div>
+        <label className="block text-sm font-medium text-gray-700">Phone (optional)</label>
+        <input
+          name="phone"
+          type="tel"
+          className="mt-1 block w-full rounded-lg border-gray-200 shadow-sm p-3"
+          placeholder="+91 98765 43210"
+        />
+      </div>
+
+      <div>
+        <label className="block text-sm font-medium text-gray-700">Message</label>
+        <textarea
+          name="message"
+          rows={5}
+          required
+          className="mt-1 block w-full rounded-lg border-gray-200 shadow-sm p-3"
+          placeholder="Write your message..."
+        />
+      </div>
+
+      <button type="submit" className="btn-submit">
+        Send message
+      </button>
+    </form>
+  );
+};
+
 const ContactSection: React.FC = () => {
   return (
     <section className="relative bg-white">
@@ -60,7 +125,6 @@ const ContactSection: React.FC = () => {
             </p>
 
             <div className="mt-6 space-y-5">
-              {/* Email ONLY */}
               <ContactCard
                 icon={<Mail className="h-5 w-5" />}
                 title="Email"
@@ -83,7 +147,7 @@ const ContactSection: React.FC = () => {
         </div>
       </div>
 
-      {/* Submit Button Style */}
+      {/* Submit Button Styling */}
       <style>{`
         .contact-form { overflow: visible; }
         .contact-form button[type="submit"],
