@@ -205,7 +205,7 @@ const ContactSection: React.FC = () => {
                       name="phone"
                       type="tel"
                       className="mt-1 block w-full rounded-lg border-gray-200 shadow-sm p-3"
-                      placeholder="+91 98765 43210"
+                      placeholder=""
                     />
                   </div>
 
