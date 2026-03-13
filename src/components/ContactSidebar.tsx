@@ -96,6 +96,22 @@ const countries = [
     ],
   },
   {
+    code: "in",
+    name: "India",
+    lat: 13.089649,
+    lng: 80.2252803,
+    cities: [
+      {
+        name: "chennai",
+        lat: 13.089649,
+        lng: 80.2252803,
+        address:
+          "G3,KAIZEN, Plot No. 565Q, 18th Street, Anna Nagar East, Chennai-600102.",
+        contacts: ["+91 9567214256"],
+      },
+    ],
+  },
+  {
     code: "th",
     name: "Thailand",
     lat: 13.7563,
