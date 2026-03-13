@@ -32,6 +32,11 @@ const offices = [
     address:
       "HS(D) 576585 PTD 233430, No.19A, Jalan Sagai 6, Taman Pasir Putih, 81700 Pasir Gudang, Johor",
     phone: "+60 16-959 4075",
+  }, {
+    country: "INDIA - CHENNAI",
+    address:
+      "G3,KAIZEN, Plot No. 565Q, 18th Street, Anna Nagar East, Chennai-600102.",
+    phone: "+91 9567214256",
   },
   {
     country: "SAUDI ARABIA - DAMMAM",
